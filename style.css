@@ -1,0 +1,36 @@
+body {
+    font-family: 'Inter', 'Noto Sans KR', sans-serif;
+    background-color: #ffffff; /* White background */
+    color: #1F2937; /* Dark Gray text */
+}
+
+.skill-bar-bg {
+    background-color: #E5E7EB; /* Light gray for bar background */
+}
+
+.skill-bar-fill {
+    background-color: #111827; /* Black fill */
+}
+
+/* For Timeline alignment on mobile */
+@media (max-width: 768px) {
+    .left-timeline, .right-timeline {
+        justify-content: flex-start;
+    }
+    .left-timeline > div:first-child, .right-timeline > div:first-child {
+        display: none;
+    }
+    .left-timeline > .order-1:last-child, .right-timeline > .order-1:last-child {
+        width: calc(100% - 4rem); /* Adjust width for mobile */
+        text-align: left !important;
+        padding-left: 1.5rem;
+        padding-right: 0;
+    }
+}
+
+.sticky-year-header {
+    position: -webkit-sticky; /* For Safari */
+    position: sticky;
+    top: 80px; /* Adjust based on your fixed header's height */
+    z-index: 10;
+}

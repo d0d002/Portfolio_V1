@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>김도아 | AI 서비스 기획자 포트폴리오</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <!-- ScrollReveal CDN -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="w-full bg-black text-white">
+    <!-- Header -->
+    <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#hero" class="text-2xl font-bold">Doah Kim</a>
+            <nav class="hidden md:flex items-center space-x-2">
+                <a href="#about" class="px-4 py-2 rounded-md text-gray-300 hover:bg-gray-800 hover:text-white transition-colors duration-300 font-semibold">ABOUT</a>
+                <a href="#skills-detailed" class="px-4 py-2 rounded-md text-gray-300 hover:bg-gray-800 hover:text-white transition-colors duration-300 font-semibold">SKILLS</a>
+                <a href="#ai-highlights" class="px-4 py-2 rounded-md text-gray-300 hover:bg-gray-800 hover:text-white transition-colors duration-300 font-semibold">AI HIGHLIGHTS</a>
+                <a href="#projects" class="px-4 py-2 rounded-md text-gray-300 hover:bg-gray-800 hover:text-white transition-colors duration-300 font-semibold">PROJECTS</a>
+                <a href="#contact" class="px-4 py-2 rounded-md text-gray-300 hover:bg-gray-800 hover:text-white transition-colors duration-300 font-semibold">CONTACT</a>
+                <a 
+                    href="https://sunset-random-5a9.notion.site/2862e1f8147681a3ab73de90e6bbf72d" 
+                    target="_blank"
+                    class="ml-4 px-5 py-2 rounded-full bg-white text-black font-semibold hover:bg-gray-300 transition-colors duration-300 shadow"
+                >
+                    전체 프로젝트 보기
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6">
+        <!-- Hero Section -->
+        <section id="hero" class="min-h-screen flex items-center justify-center text-center relative overflow-hidden">
+             <div class="relative z-10 animate-fade-in-up px-4">
+                <img src="Slide 16_9 - 3.png" alt="김도아 포트폴리오 히어로 이미지" class="max-w-full md:max-w-4xl lg:max-w-5xl mx-auto rounded-lg shadow-2xl shadow-black/50">
+            </div>
+        </section>
+
+
+        <!-- About Me Section -->
+        <section id="about" class="py-24 md:py-32">
+            <h2 class="text-5xl md:text-6xl font-black text-white mb-16 md:mb-20 text-center tracking-widest uppercase">ABOUT ME</h2>
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <p class="text-2xl text-gray-300 leading-relaxed">
+                    기술이 아닌 사람을 중심에 두고 서비스 경험을 설계합니다.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Principle 1 -->
+                <div class="bg-gray-900 border border-gray-800 rounded-2xl p-8 text-center transition-all duration-300 hover:shadow-2xl hover:shadow-gray-900/50 hover:transform hover:-translate-y-2 hover:border-gray-700 sr-item">
+                    <div class="flex justify-center mb-4">
+                        <svg class="w-12 h-12 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a3.002 3.002 0 013.39-2.142 3.002 3.002 0 013.39 2.142m0 0V11a3 3 0 00-3-3H9a3 3 0 00-3 3v.143m3.356 1.857L12 14.5l2.644-2.5M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-white">데이터 기반 사용자 이해</h3>
+                    <p class="text-gray-400">정량/정성 데이터를 통해 눈에 보이지 않는 사용자의 진짜 문제와 니즈를 파악합니다.</p>
+                </div>
+                <!-- Principle 2 -->
+                <div class="bg-gray-900 border border-gray-800 rounded-2xl p-8 text-center transition-all duration-300 hover:shadow-2xl hover:shadow-gray-900/50 hover:transform hover:-translate-y-2 hover:border-gray-700 sr-item" style="transition-delay: 200ms;">
+                    <div class="flex justify-center mb-4">
+                        <svg class="w-12 h-12 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-white">최적의 AI 기술 탐색</h3>
+                    <p class="text-gray-400">LLM, Vision AI 등 문제 해결에 가장 적합한 기술을 탐색하고 적용하여 솔루션을 구현합니다.</p>
+                </div>
+                <!-- Principle 3 -->
+                <div class="bg-gray-900 border border-gray-800 rounded-2xl p-8 text-center transition-all duration-300 hover:shadow-2xl hover:shadow-gray-900/50 hover:transform hover:-translate-y-2 hover:border-gray-700 sr-item" style="transition-delay: 400ms;">
+                    <div class="flex justify-center mb-4">
+                        <svg class="w-12 h-12 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 3.055A9.001 9.001 0 1020.945 13H11V3.055z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.488 9H15V3.512A9.025 9.025 0 0120.488 9z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-white">실질적인 변화 창출</h3>
+                    <p class="text-gray-400">사용자가 자연스럽게 받아들이고 활용할 수 있는 UX로 구체적인 가치를 전달합니다.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills-detailed" class="py-24 md:py-32 bg-gradient-to-b from-black to-orange-900/50 -mx-6 px-6">
+            <div class="container mx-auto">
+                <h2 class="text-5xl md:text-6xl font-black text-white mb-16 md:mb-20 text-center tracking-widest uppercase">SKILLS</h2>
+                
+                <div class="space-y-16 mb-24">
+                    <div class="sr-item">
+                        <h3 class="text-4xl font-black text-white mb-8 text-center md:text-left">TECHNICAL SKILLS</h3>
+                        <div class="grid md:grid-cols-2 gap-x-12 gap-y-10">
+                            <div>
+                                <h4 class="text-lg font-semibold text-gray-300 mb-3">PRODUCT & UX</h4>
+                                <div class="w-full h-4 rounded-full bg-gray-800 overflow-hidden">
+                                    <div class="h-4 rounded-full" style="width: 90%; background: linear-gradient(90deg, #ffb347 0%, #ff7f50 100%); box-shadow: 0 2px 8px 0 #ffb34755; transition: width 1s;"></div>
+                                </div>
+                                <div class="text-right text-sm text-orange-300 font-bold mt-1">95%</div>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-semibold text-gray-300 mb-3">AI & DATA ANALYSIS (PYTHON, R, SQL)</h4>
+                                <div class="w-full h-4 rounded-full bg-gray-800 overflow-hidden">
+                                    <div class="h-4 rounded-full" style="width: 95%; background: linear-gradient(90deg, #ffb347 0%, #ff7f50 100%); box-shadow: 0 2px 8px 0 #ffb34755; transition: width 1s;"></div>
+                                </div>
+                                <div class="text-right text-sm text-orange-300 font-bold mt-1">100%</div>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-semibold text-gray-300 mb-3">AI & ML LIBRARIES (PYTORCH, SCIKIT-LEARN)</h4>
+                                <div class="w-full h-4 rounded-full bg-gray-800 overflow-hidden">
+                                    <div class="h-4 rounded-full" style="width: 85%; background: linear-gradient(90deg, #ffb347 0%, #ff7f50 100%); box-shadow: 0 2px 8px 0 #ffb34755; transition: width 1s;"></div>
+                                </div>
+                                <div class="text-right text-sm text-orange-300 font-bold mt-1">90%</div>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-semibold text-gray-300 mb-3">CLOUD & OPS (AWS)</h4>
+                                <div class="w-full h-4 rounded-full bg-gray-800 overflow-hidden">
+                                    <div class="h-4 rounded-full" style="width: 75%; background: linear-gradient(90deg, #ffb347 0%, #ff7f50 100%); box-shadow: 0 2px 8px 0 #ffb34755; transition: width 1s;"></div>
+                                </div>
+                                <div class="text-right text-sm text-orange-300 font-bold mt-1">90%</div>
+                            </div>
+                        </div>
+                    </div>
+    
+                    <div class="grid md:grid-cols-2 gap-16 sr-item" style="transition-delay: 200ms;">
+                        <div>
+                            <h3 class="text-4xl font-black text-white mb-8 text-center md:text-left">KNOWLEDGE</h3>
+                            <div class="flex flex-wrap justify-center md:justify-start">
+                                <span class="inline-block bg-gray-800 rounded-full px-4 py-2 text-sm font-semibold text-gray-300 mr-2 mb-2 transition-colors hover:bg-gray-700">Business Analysis</span><span class="inline-block bg-gray-800 rounded-full px-4 py-2 text-sm font-semibold text-gray-300 mr-2 mb-2 transition-colors hover:bg-gray-700">DTx Market</span><span class="inline-block bg-gray-800 rounded-full px-4 py-2 text-sm font-semibold text-gray-300 mr-2 mb-2 transition-colors hover:bg-gray-700">Data Research</span><span class="inline-block bg-gray-800 rounded-full px-4 py-2 text-sm font-semibold text-gray-300 mr-2 mb-2 transition-colors hover:bg-gray-700">LLM Architecture</span><span class="inline-block bg-gray-800 rounded-full px-4 py-2 text-sm font-semibold text-gray-300 mr-2 mb-2 transition-colors hover:bg-gray-700">XAI</span><span class="inline-block bg-gray-800 rounded-full px-4 py-2 text-sm font-semibold text-gray-300 mr-2 mb-2 transition-colors hover:bg-gray-700">Vision Transformer</span>
+                            </div>
+                        </div>
+                         <div>
+                            <h3 class="text-4xl font-black text-white mb-8 text-center md:text-left">ABILITIES</h3>
+                            <div class="flex flex-wrap justify-center md:justify-start">
+                                <span class="inline-block bg-gray-800 rounded-full px-4 py-2 text-sm font-semibold text-gray-300 mr-2 mb-2 transition-colors hover:bg-gray-700">Strategic Thinking</span><span class="inline-block bg-gray-800 rounded-full px-4 py-2 text-sm font-semibold text-gray-300 mr-2 mb-2 transition-colors hover:bg-gray-700">Data-driven Planning</span><span class="inline-block bg-gray-800 rounded-full px-4 py-2 text-sm font-semibold text-gray-300 mr-2 mb-2 transition-colors hover:bg-gray-700">Problem Solving</span><span class="inline-block bg-gray-800 rounded-full px-4 py-2 text-sm font-semibold text-gray-300 mr-2 mb-2 transition-colors hover:bg-gray-700">Execution</span><span class="inline-block bg-gray-800 rounded-full px-4 py-2 text-sm font-semibold text-gray-300 mr-2 mb-2 transition-colors hover:bg-gray-700">Leadership</span><span class="inline-block bg-gray-800 rounded-full px-4 py-2 text-sm font-semibold text-gray-300 mr-2 mb-2 transition-colors hover:bg-gray-700">Communication</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-16 pt-16 border-t border-gray-700/50">
+                    <!-- Technical Skills -->
+                    <div class="bg-gray-800 rounded-2xl p-10 shadow-lg sr-item">
+                        <h3 class="text-3xl font-bold text-white mb-6">Technical Skills</h3>
+                        <ul class="space-y-4 text-gray-300 text-lg">
+                            <li><strong class="font-semibold text-orange-300">AI & 데이터 분석:</strong> Python, R, SQL, Computer Vision, LLM, NLP</li>
+                            <li><strong class="font-semibold text-orange-300">제품 기획 & UX:</strong> Figma, 프로토타이핑, 사용자 리서치(FGI), 데이터 기반 기획</li>
+                            <li><strong class="font-semibold text-orange-300">AI 라이브러리:</strong> PyTorch, Scikit-learn</li>
+                            <li><strong class="font-semibold text-orange-300">클라우드:</strong> AWS (Technical & Cloud Practitioner Essentials 이수)</li>
+                            <li><strong class="font-semibold text-orange-300">기타 툴:</strong> Power BI, Google Analytics, Notion, Stata</li>
+                        </ul>
+                    </div>
+                    <!-- Soft Skills -->
+                    <div class="bg-gray-800 rounded-2xl p-10 shadow-lg sr-item" style="transition-delay: 200ms;">
+                        <h3 class="text-3xl font-bold text-white mb-6">Soft Skills</h3>
+                        <ul class="space-y-4 text-gray-300 text-lg">
+                            <li><strong class="font-semibold text-orange-300">리더십 & 실행력:</strong> 다수의 팀 리딩 경험, 아이디어를 실제 결과물로 만들어내는 추진력</li>
+                            <li><strong class="font-semibold text-orange-300">커뮤니케이션 & 협업:</strong> 다양한 전공자, 국적의 팀원들과 협업하며 시너지를 창출하는 능력</li>
+                            <li><strong class="font-semibold text-orange-300">문제 해결 능력:</strong> 데이터에 근거하여 문제의 본질을 파악하고 창의적인 해결책을 제시</li>
+                            <li><strong class="font-semibold text-orange-300">전략적 사고:</strong> 시장과 사용자 데이터를 분석하여 비즈니스 모델을 재설계하는 기획력</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI Highlights Section -->
+        <section id="ai-highlights" class="py-24 md:py-32 bg-gradient-to-b from-orange-900/50 to-black -mx-6 px-6">
+             <div class="container mx-auto">
+                <h2 class="text-5xl md:text-6xl font-black text-white mb-16 md:mb-20 text-center tracking-widest uppercase">AI HIGHLIGHTS</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10">
+                    <!-- Highlight 1 -->
+                    <div class="text-center sr-item">
+                       <h4 class="text-7xl font-extrabold text-white mb-2">74x</h4>
+                       <h3 class="text-xl font-bold text-white mb-2 uppercase">AI Model Optimization</h3>
+                       <p class="text-gray-400">의료 영상 3D 정합 모델 처리 속도를 400초에서 5초로 단축했습니다.</p>
+                    </div>
+                    <!-- Highlight 2 -->
+                    <div class="text-center sr-item" style="transition-delay: 200ms;">
+                        <img src="https://img.icons8.com/ios-filled/100/ffffff/prize.png" alt="Award Icon" class="h-20 w-20 mx-auto mb-3"/>
+                        <h3 class="text-xl font-bold text-white mb-2 uppercase">End-to-End AI Service</h3>
+                        <p class="text-gray-400">'Nutri-Scan' 기획/개발을 주도하여 보건복지부장관상을 수상했습니다.</p>
+                    </div>
+                    <!-- Highlight 3 -->
+                    <div class="text-center sr-item" style="transition-delay: 400ms;">
+                        <h4 class="text-7xl font-extrabold text-white mb-2">5<span class="text-4xl">min</span></h4>
+                        <h3 class="text-xl font-bold text-white mb-2 uppercase">LLM Workflow Automation</h3>
+                        <p class="text-gray-400">2시간 분량의 사용자 인터뷰를 5분만에 분석하는 워크플로우를 구축했습니다.</p>
+                    </div>
+                    <!-- Highlight 4 -->
+                    <div class="text-center sr-item" style="transition-delay: 600ms;">
+                        <img src="https://img.icons8.com/ios-filled/100/ffffff/test-tube.png" alt="Research Icon" class="h-20 w-20 mx-auto mb-3"/>
+                        <h3 class="text-xl font-bold text-white mb-2 uppercase">AI-Powered Research</h3>
+                        <p class="text-gray-400">LLM으로 SCI급 문헌 분석을 자동화하고 400명 규모의 정량 설문을 수행했습니다.</p>
+                    </div>
+                </div>
+             </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-24 md:py-32">
+            <h2 class="text-5xl md:text-6xl font-black text-white mb-16 md:mb-20 text-center tracking-widest uppercase">PROJECTS</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Project 1 -->
+                <div class="bg-gray-900 border border-gray-800 rounded-2xl p-6 transition-all duration-300 hover:shadow-2xl hover:shadow-gray-900/50 hover:transform hover:-translate-y-2 hover:border-gray-700 overflow-hidden sr-item">
+                    <div class="p-4">
+                        <h3 class="text-2xl font-bold text-white mb-2">Nutri-Scan (의료 AI 솔루션)</h3>
+                        <p class="text-gray-400 mb-4">Computer Vision으로 의료 현장의 영양 관리 비효율 문제를 해결한 End-to-End 프로젝트</p>
+                        <div class="mb-4"><span class="inline-block bg-gray-800 rounded-full px-4 py-2 text-sm font-semibold text-gray-300 mr-2 mb-2 transition-colors hover:bg-gray-700">Computer Vision</span></div>
+                        <a href="#" class="font-semibold text-orange-400 hover:text-orange-300 transition-colors open-modal-btn" data-modal-target="modal-nutri-scan">자세히 보기 &rarr;</a>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="bg-gray-900 border border-gray-800 rounded-2xl p-6 transition-all duration-300 hover:shadow-2xl hover:shadow-gray-900/50 hover:transform hover:-translate-y-2 hover:border-gray-700 overflow-hidden sr-item" style="transition-delay: 200ms;">
+                    <div class="p-4">
+                        <h3 class="text-2xl font-bold text-white mb-2">Gonnect (AI 비자 에이전트)</h3>
+                        <p class="text-gray-400 mb-4">PM/PO로서 베트남 현지 리서치를 통해 성공적인 비즈니스 모델 피벗을 이끈 프로젝트</p>
+                        <div class="mb-4"><span class="inline-block bg-gray-800 rounded-full px-4 py-2 text-sm font-semibold text-gray-300 mr-2 mb-2 transition-colors hover:bg-gray-700">LLM</span><span class="inline-block bg-gray-800 rounded-full px-4 py-2 text-sm font-semibold text-gray-300 mr-2 mb-2 transition-colors hover:bg-gray-700">NLP</span><span class="inline-block bg-gray-800 rounded-full px-4 py-2 text-sm font-semibold text-gray-300 mr-2 mb-2 transition-colors hover:bg-gray-700">Whisper API</span></div>
+                        <a href="#" class="font-semibold text-orange-400 hover:text-orange-300 transition-colors open-modal-btn" data-modal-target="modal-gonnect">자세히 보기 &rarr;</a>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="bg-gray-900 border border-gray-800 rounded-2xl p-6 transition-all duration-300 hover:shadow-2xl hover:shadow-gray-900/50 hover:transform hover:-translate-y-2 hover:border-gray-700 overflow-hidden sr-item">
+                    <div class="p-4">
+                        <h3 class="text-2xl font-bold text-white mb-2">깐부 (금융 AI 에이전트)</h3>
+                        <p class="text-gray-400 mb-4">XAI 개념을 적용하여 사용자 신뢰도를 높인 초개인화 LLM 에이전트 아키텍처 설계</p>
+                        <div class="mb-4"><span class="inline-block bg-gray-800 rounded-full px-4 py-2 text-sm font-semibold text-gray-300 mr-2 mb-2 transition-colors hover:bg-gray-700">Generative AI</span><span class="inline-block bg-gray-800 rounded-full px-4 py-2 text-sm font-semibold text-gray-300 mr-2 mb-2 transition-colors hover:bg-gray-700">FinBERT</span></div>
+                        <a href="#" class="font-semibold text-orange-400 hover:text-orange-300 transition-colors open-modal-btn" data-modal-target="modal-kkanbu">자세히 보기 &rarr;</a>
+                    </div>
+                </div>
+                <!-- Project 4 -->
+                <div class="bg-gray-900 border border-gray-800 rounded-2xl p-6 transition-all duration-300 hover:shadow-2xl hover:shadow-gray-900/50 hover:transform hover:-translate-y-2 hover:border-gray-700 overflow-hidden sr-item" style="transition-delay: 200ms;">
+                    <div class="p-4">
+                        <h3 class="text-2xl font-bold text-white mb-2">DTx 플랫폼 사용자 가치 분석</h3>
+                        <p class="text-gray-400 mb-4">컨조인트 분석과 AI 리서치 자동화를 결합하여 400명 규모의 사용자 선호도를 정량 분석</p>
+                        <div class="mb-4"><span class="inline-block bg-gray-800 rounded-full px-4 py-2 text-sm font-semibold text-gray-300 mr-2 mb-2 transition-colors hover:bg-gray-700">LLM Research Automation</span></div>
+                        <a href="#" class="font-semibold text-orange-400 hover:text-orange-300 transition-colors open-modal-btn" data-modal-target="modal-dtx">자세히 보기 &rarr;</a>
+                    </div>
+                </div>
+            </div>
+            <!-- 더 많은 프로젝트 보러가기 버튼 -->
+            <div class="flex justify-center mt-12">
+                <a href="https://sunset-random-5a9.notion.site/2862e1f8147681a3ab73de90e6bbf72d" target="_blank"
+                   class="px-8 py-4 rounded-full bg-gradient-to-r from-orange-400 to-orange-600 text-white font-bold text-lg shadow-lg hover:from-orange-500 hover:to-orange-700 transition-all duration-300">
+                    더 많은 프로젝트 보러가기
+                </a>
+            </div>
+            </div>
+        </section>
+
+        <!-- Credentials Section -->
+        <section id="credentials" class="py-24 md:py-32">
+            <h2 class="text-5xl md:text-6xl font-black text-white mb-16 md:mb-20 text-center tracking-widest uppercase">CREDENTIALS</h2>
+            <div class="container mx-auto">
+                <div class="grid md:grid-cols-2 gap-16">
+                    <!-- Awards & Honors -->
+                    <div class="sr-item">
+                        <h3 class="text-3xl font-bold text-white mb-8">수상 경력 (Awards & Honors)</h3>
+                        <div class="space-y-6">
+                            <div class="flex">
+                                <div class="flex flex-col items-center mr-6">
+                                    <div class="w-6 h-6 bg-orange-400 rounded-full flex items-center justify-center ring-4 ring-gray-800"><svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg></div>
+                                    <div class="w-px h-full bg-gray-700"></div>
+                                </div>
+                                 <div class="pb-6">
+                                     <p class="text-orange-300 font-semibold">2022</p>
+                                     <h4 class="text-xl font-bold text-white">데이터사이언스 교내 학술제 (최우수상)</h4>
+                                     <p class="text-gray-400">성균관대학교</p>
+                                 </div>
+                            </div>
+                            <div class="flex">
+                                <div class="flex flex-col items-center mr-6">
+                                    <div class="w-6 h-6 bg-orange-400 rounded-full flex items-center justify-center ring-4 ring-gray-800"><svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg></div>
+                                    <div class="w-px h-full bg-gray-700"></div>
+                                </div>
+                                <div class="pb-6">
+                                     <p class="text-orange-300 font-semibold">2023</p>
+                                     <h4 class="text-xl font-bold text-white">의료인공지능 아이디어 경진대회 보건복지부장관상 (대상)</h4>
+                                     <p class="text-gray-400">보건복지부</p>
+                                </div>
+                            </div>
+                            <div class="flex">
+                                <div class="flex flex-col items-center mr-6">
+                                    <div class="w-6 h-6 bg-orange-400 rounded-full flex items-center justify-center ring-4 ring-gray-800"><svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg></div>
+                                    <div class="w-px h-full bg-gray-700"></div>
+                                </div>
+                                <div class="pb-6">
+                                     <p class="text-orange-300 font-semibold">2023</p>
+                                     <h4 class="text-xl font-bold text-white">탄소중립 아이디어 공모전 (최우수상)</h4>
+                                     <p class="text-gray-400">국토교통부</p>
+                                </div>
+                            </div>
+                            <div class="flex">
+                                <div class="flex flex-col items-center mr-6">
+                                    <div class="w-6 h-6 bg-orange-400 rounded-full flex items-center justify-center ring-4 ring-gray-800"><svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg></div>
+                                    <div class="w-px h-full bg-gray-700"></div>
+                                </div>
+                                <div class="pb-6">
+                                     <p class="text-orange-300 font-semibold">2024</p>
+                                     <h4 class="text-xl font-bold text-white">융합기초프로젝트 총장상 (우수상)</h4>
+                                     <p class="text-gray-400">성균관대학교</p>
+                                </div>
+                            </div>
+                            <div class="flex">
+                                <div class="flex flex-col items-center mr-6">
+                                    <div class="w-6 h-6 bg-orange-400 rounded-full flex items-center justify-center ring-4 ring-gray-800"><svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg></div>
+                                    <div class="w-px h-full bg-gray-700"></div>
+                                </div>
+                                <div class="pb-6">
+                                    <p class="text-orange-300 font-semibold">2025</p>
+                                    <h4 class="text-xl font-bold text-white">President's List (총장상)</h4>
+                                    <p class="text-gray-400">성균관대학교</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Certifications & Activities -->
+                    <div class="sr-item" style="transition-delay: 200ms;">
+                        <h3 class="text-3xl font-bold text-white mb-8">자격증 및 주요 활동</h3>
+                        <ul class="space-y-5 text-gray-300 text-lg">
+                            <li class="flex items-start"><span class="text-orange-400 mr-3 mt-1">&#10003;</span><span><strong class="text-white">AI 개발 인턴 | 니어브레인 (NearBrain)</strong><br><span class="text-gray-400 text-base">의료 영상 3D 정합 모델 개발, 처리 속도 74배 향상</span></span></li>
+                            <li class="flex items-start"><span class="text-orange-400 mr-3 mt-1">&#10003;</span><span><strong class="text-white">AWS Technical Essentials</strong> | AWS<br><span class="text-gray-400 text-base">이수기간: 24.02.02<br>주요 내용: AWS 기반 클라우드 컴퓨팅, 스토리지 및 네트워킹</span></span></li>
+                            <li class="flex items-start"><span class="text-orange-400 mr-3 mt-1">&#10003;</span><span><strong class="text-white">AWS Cloud Practitioner Essentials</strong> | AWS<br><span class="text-gray-400 text-base">이수기간: 24.02.01<br>주요 내용: AWS 서비스, 보안, 아키텍처, 요금 및 지원</span></span></li>
+                            <li class="flex items-start"><span class="text-orange-400 mr-3 mt-1">&#10003;</span><span><strong class="text-white">SeTA-Social entrepreneurship Team Academy</strong> | MONDRAGON TEAM ACADEMY</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline Section -->
+        <section id="timeline" class="py-24 md:py-32 bg-gray-900 -mx-6 px-6">
+            <div class="container mx-auto">
+                <h2 class="text-5xl md:text-6xl font-black text-white mb-20 text-center tracking-widest uppercase">MY TIMELINE</h2>
+                <div class="relative wrap overflow-hidden p-4 md:p-10">
+                    <div class="absolute border-2-2 border-orange-400/30 h-full border" style="left: 50%;"></div>
+                    
+                    <!-- 2025 -->
+                    <div class="mb-10 flex justify-center w-full">
+                        <div class="z-20 flex items-center bg-orange-500 shadow-xl w-24 h-10 rounded-full">
+                            <h1 class="mx-auto text-white font-bold text-lg">2025</h1>
+                        </div>
+                    </div>
+                    <div class="mb-8 flex justify-between items-center w-full right-timeline sr-item">
+                        <div class="order-1 md:w-5/12"></div>
+                        <div class="z-20 flex items-center order-1 bg-gray-800 shadow-xl w-4 h-4 rounded-full ring-4 ring-orange-400"></div>
+                        <div class="order-1 w-full md:w-5/12 px-6">
+                            <p class="text-sm font-semibold text-orange-300 mb-1">9월</p>
+                            <h4 class="font-bold text-white text-md">CJ AX WAVE AI 서비스 기획자</h4>
+                        </div>
+                    </div>
+                    <div class="mb-8 flex justify-between md:flex-row-reverse items-center w-full left-timeline sr-item">
+                        <div class="order-1 md:w-5/12"></div>
+                        <div class="z-20 flex items-center order-1 bg-gray-800 shadow-xl w-4 h-4 rounded-full ring-4 ring-orange-400"></div>
+                        <div class="order-1 w-full md:w-5/12 px-6 text-right">
+                            <p class="text-sm font-semibold text-orange-300 mb-1">3월 ~ 7월</p>
+                            <h4 class="font-bold text-white text-md">DTx 플랫폼 사용자 효용가치 분석 논문 연구</h4>
+                        </div>
+                    </div>
+
+                    <!-- 2024 -->
+                    <div class="mb-10 flex justify-center w-full">
+                        <div class="z-20 flex items-center bg-orange-500 shadow-xl w-24 h-10 rounded-full">
+                            <h1 class="mx-auto text-white font-bold text-lg">2024</h1>
+                        </div>
+                    </div>
+                    <div class="mb-8 flex justify-between items-center w-full right-timeline sr-item">
+                        <div class="order-1 md:w-5/12"></div>
+                        <div class="z-20 flex items-center order-1 bg-gray-800 shadow-xl w-4 h-4 rounded-full ring-4 ring-orange-400"></div>
+                        <div class="order-1 w-full md:w-5/12 px-6">
+                            <p class="text-sm font-semibold text-orange-300 mb-1">6월 ~ 8월</p>
+                            <h4 class="font-bold text-white text-md">융합기초프로젝트 소셜 비즈니스 경진대회 (우수상)</h4>
+                        </div>
+                    </div>
+                    <div class="mb-8 flex justify-between md:flex-row-reverse items-center w-full left-timeline sr-item">
+                        <div class="order-1 md:w-5/12"></div>
+                        <div class="z-20 flex items-center order-1 bg-gray-800 shadow-xl w-4 h-4 rounded-full ring-4 ring-orange-400"></div>
+                        <div class="order-1 w-full md:w-5/12 px-6 text-right">
+                            <p class="text-sm font-semibold text-orange-300 mb-1">3월 ~ 4월</p>
+                            <h4 class="font-bold text-white text-md">R 기반 항공사 고객 만족도 예측 모델 개발</h4>
+                        </div>
+                    </div>
+
+                    <!-- 2023 -->
+                    <div class="mb-10 flex justify-center w-full sticky-year-header">
+                        <div class="z-20 flex items-center bg-orange-500 shadow-xl w-24 h-10 rounded-full">
+                            <h1 class="mx-auto text-white font-bold text-lg">2023</h1>
+                        </div>
+                    </div>
+                    <div class="mb-8 flex justify-between items-center w-full right-timeline sr-item">
+                        <div class="order-1 md:w-5/12"></div>
+                        <div class="z-20 flex items-center order-1 bg-gray-800 shadow-xl w-4 h-4 rounded-full ring-4 ring-orange-400"></div>
+                        <div class="order-1 w-full md:w-5/12 px-6">
+                            <p class="text-sm font-semibold text-orange-300 mb-1">12월 ~ 24년 2월</p>
+                            <h4 class="font-bold text-white text-md">니어브레인(NearBrain) AI 개발 인턴</h4>
+                        </div>
+                    </div>
+                    <div class="mb-8 flex justify-between md:flex-row-reverse items-center w-full left-timeline sr-item">
+                        <div class="order-1 md:w-5/12"></div>
+                        <div class="z-20 flex items-center order-1 bg-gray-800 shadow-xl w-4 h-4 rounded-full ring-4 ring-orange-400"></div>
+                        <div class="order-1 w-full md:w-5/12 px-6 text-right">
+                            <p class="text-sm font-semibold text-orange-300 mb-1">9월 ~ 12월</p>
+                            <h4 class="font-bold text-white text-md">의료인공지능 아이디어 경진대회 (대상)</h4>
+                        </div>
+                    </div>
+                    <div class="mb-8 flex justify-between items-center w-full right-timeline sr-item">
+                        <div class="order-1 md:w-5/12"></div>
+                        <div class="z-20 flex items-center order-1 bg-gray-800 shadow-xl w-4 h-4 rounded-full ring-4 ring-orange-400"></div>
+                        <div class="order-1 w-full md:w-5/12 px-6">
+                            <p class="text-sm font-semibold text-orange-300 mb-1">7월 ~ 12월</p>
+                            <h4 class="font-bold text-white text-md">사회적 기업가정신 창업 경진대회 (최고의 팀 학습상)</h4>
+                        </div>
+                    </div>
+                    <div class="mb-8 flex justify-between md:flex-row-reverse items-center w-full left-timeline sr-item">
+                        <div class="order-1 md:w-5/12"></div>
+                        <div class="z-20 flex items-center order-1 bg-gray-800 shadow-xl w-4 h-4 rounded-full ring-4 ring-orange-400"></div>
+                        <div class="order-1 w-full md:w-5/12 px-6 text-right">
+                            <p class="text-sm font-semibold text-orange-300 mb-1">3월 ~ 5월</p>
+                            <h4 class="font-bold text-white text-md">데이터사이언스 교내 학술제 (최우수상)</h4>
+                        </div>
+                    </div>
+                    <div class="mb-8 flex justify-between items-center w-full right-timeline sr-item">
+                        <div class="order-1 md:w-5/12"></div>
+                        <div class="z-20 flex items-center order-1 bg-gray-800 shadow-xl w-4 h-4 rounded-full ring-4 ring-orange-400"></div>
+                        <div class="order-1 w-full md:w-5/12 px-6">
+                            <p class="text-sm font-semibold text-orange-300 mb-1">1월 ~ 24년 3월</p>
+                            <h4 class="font-bold text-white text-md">데이터사이언스융합전공 제2대 학생회</h4>
+                        </div>
+                    </div>
+
+                    <!-- 2022 -->
+                    <div class="mb-10 flex justify-center w-full sticky-year-header" style="top: 80px;">
+                        <div class="z-20 flex items-center bg-orange-500 shadow-xl w-24 h-10 rounded-full ">
+                            <h1 class="mx-auto text-white font-bold text-lg">2022</h1>
+                        </div>
+                    </div>
+                    <div class="mb-8 flex justify-between md:flex-row-reverse items-center w-full left-timeline sr-item">
+                        <div class="order-1 md:w-5/12"></div>
+                        <div class="z-20 flex items-center order-1 bg-gray-800 shadow-xl w-4 h-4 rounded-full ring-4 ring-orange-400"></div>
+                        <div class="order-1 w-full md:w-5/12 px-6 text-right">
+                            <p class="text-sm font-semibold text-orange-300 mb-1">12월</p>
+                            <h4 class="font-bold text-white text-md">데이터사이언스융합전공 전공 변경</h4>
+                        </div>
+                    </div>
+                    <div class="mb-8 flex justify-between items-center w-full right-timeline sr-item">
+                        <div class="order-1 md:w-5/12"></div>
+                        <div class="z-20 flex items-center order-1 bg-gray-800 shadow-xl w-4 h-4 rounded-full ring-4 ring-orange-400"></div>
+                        <div class="order-1 w-full md:w-5/12 px-6">
+                            <p class="text-sm font-semibold text-orange-300 mb-1">8월 ~ 23년 2월</p>
+                            <h4 class="font-bold text-white text-md">성균관대학교 유학생 멘토링 및 교류 활동</h4>
+                        </div>
+                    </div>
+                    <div class="mb-8 flex justify-between md:flex-row-reverse items-center w-full left-timeline sr-item">
+                        <div class="order-1 md:w-5/12"></div>
+                        <div class="z-20 flex items-center order-1 bg-gray-800 shadow-xl w-4 h-4 rounded-full ring-4 ring-orange-400"></div>
+                        <div class="order-1 w-full md:w-5/12 px-6 text-right">
+                            <p class="text-sm font-semibold text-orange-300 mb-1">11월</p>
+                            <h4 class="font-bold text-white text-md">스타필드 서비스 경험 디자인 프로젝트 (Power BI)</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-24 md:py-32 text-center">
+            <h2 class="text-5xl md:text-6xl font-black text-white mb-16 md:mb-20 text-center tracking-widest uppercase">CONTACT</h2>
+            <p class="text-xl text-gray-400 max-w-2xl mx-auto mb-8">인공지능으로 모든이에게 더 가능성을. <br>더 나은 내일을 만들어 나가겠습니다.</p>
+            <a href="mailto:kdoah02@gmail.com" 
+               class="inline-block bg-white text-black font-bold text-lg px-8 py-4 rounded-full hover:bg-gray-300 transform transition-all duration-300">
+                kdoah02@gmail.com
+            </a>
+        </section>
+    </main>
+
+    <footer class="text-center py-8 border-t border-gray-800">
+        <p class="text-gray-500">&copy; 2025 Doah Kim. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Modals -->
+    <!-- Nutri-Scan Modal -->
+    <div id="modal-nutri-scan" class="fixed inset-0 bg-black/70 backdrop-blur-sm z-50 hidden items-center justify-center p-4 modal">
+        <div class="bg-gray-900 border border-gray-700 rounded-2xl shadow-2xl w-full max-w-3xl max-h-[90vh] overflow-y-auto relative">
+            <button class="absolute top-4 right-4 text-gray-400 hover:text-white transition-colors close-modal-btn">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+            <div class="p-8 md:p-12">
+                <h3 class="text-3xl font-bold text-white mb-2">Nutri-Scan (의료 AI 솔루션)</h3>
+                <div class="my-6 border-t border-gray-700"></div>
+                <div class="space-y-6 text-gray-300 leading-relaxed">
+                    <div>
+                        <h4 class="text-xl font-semibold text-orange-300 mb-2">문제 정의</h4>
+                        <p>병원 회진 시, 의료진이 환자의 영양 및 수분 섭취량을 수기로 기록하는 비효율과 부정확성 문제를 발견했습니다. 환자의 기억에 의존하는 기존 방식은 데이터의 신뢰도가 낮아 체계적인 영양 관리를 어렵게 만들었습니다.</p>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-semibold text-orange-300 mb-2">해결 과정</h4>
+                        <ul class="list-disc list-inside space-y-2">
+                            <li><strong class="text-white">사용자 리서치:</strong> 삼성병원 교수님과 의료진을 직접 인터뷰하여 현장의 Pain Point를 구체적으로 파악했습니다.</li>
+                            <li><strong class="text-white">AI 솔루션 기획:</strong> Computer Vision 기술을 활용, 환자가 식사 후 잔반을 촬영하면 음식 종류와 양을 자동으로 인식하여 섭취 영양소를 정량화하는 아이디어를 기획했습니다.</li>
+                            <li><strong class="text-white">기술 설계:</strong> 음식 이미지 인식을 위한 AI 모델을 설계하고, 분석된 영양 정보를 EMR(전자의무기록)에 자동으로 연동하는 시스템 아키텍처를 구축했습니다.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-semibold text-orange-300 mb-2">성과</h4>
+                        <ul class="list-disc list-inside space-y-2">
+                            <li>의료진의 회진 시간을 단축하고, 데이터 기반의 정확한 영양 관리를 가능하게 하여 업무 효율성과 환자 케어의 질을 동시에 향상시켰습니다.</li>
+                            <li>아이디어의 혁신성과 실용성을 인정받아 2023 의료인공지능 아이디어 경진대회에서 보건복지부장관상(대상)을 수상했습니다.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gonnect Modal -->
+    <div id="modal-gonnect" class="fixed inset-0 bg-black/70 backdrop-blur-sm z-50 hidden items-center justify-center p-4 modal">
+        <div class="bg-gray-900 border border-gray-700 rounded-2xl shadow-2xl w-full max-w-3xl max-h-[90vh] overflow-y-auto relative">
+            <button class="absolute top-4 right-4 text-gray-400 hover:text-white transition-colors close-modal-btn">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+            <div class="p-8 md:p-12">
+                <h3 class="text-3xl font-bold text-white mb-2">Gonnect (AI 비자 에이전트)</h3>
+                <div class="my-6 border-t border-gray-700"></div>
+                <div class="space-y-6 text-gray-300 leading-relaxed">
+                    <div>
+                        <h4 class="text-xl font-semibold text-orange-300 mb-2">문제 정의</h4>
+                        <p>복잡하고 번거로운 비자 발급 과정에서 많은 유학생이 시간과 비용을 낭비하는 문제를 발견했습니다. 특히 한국 시장은 유사 서비스에 대한 지불 의사(WTP)가 낮아 비즈니스 모델 확장에 한계가 있었습니다.</p>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-semibold text-orange-300 mb-2">해결 과정</h4>
+                        <ul class="list-disc list-inside space-y-2">
+                            <li><strong class="text-white">시장 분석 및 피벗:</strong> PM/PO로서 동남아 시장, 특히 베트남의 높은 성장성과 비자 수요를 파악했습니다. 현지 유학생 인터뷰를 통해 높은 지불 의사를 확인하고, 주 타겟 시장을 베트남으로 전환하는 과감한 비즈니스 모델 피벗을 주도했습니다.</li>
+                            <li><strong class="text-white">서비스 기획:</strong> LLM과 NLP 기술을 활용하여 사용자 서류 기반의 비자 승인 확률 예측, 디지털 신분증, 서류 스캔 및 자동 업로드 등 핵심 기능을 기획했습니다.</li>
+                            <li><strong class="text-white">다국적 팀 리딩:</strong> 베트남 현지 팀원 및 국내 개발자, 디자이너와 협업하며 문화적 차이를 극복하고 프로젝트를 성공적으로 이끌었습니다.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-semibold text-orange-300 mb-2">성과</h4>
+                        <ul class="list-disc list-inside space-y-2">
+                            <li>데이터 기반의 의사결정으로 타겟 시장을 재설정하고 수익 모델을 변경하여, 기존 대비 매출 도달 시점을 2배 단축하는 비즈니스 전략을 수립했습니다.</li>
+                            <li>베트남 비즈니스 해커톤에서 다래전략사업화센터상을 수상하며 아이디어의 글로벌 경쟁력을 입증했습니다.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Kkanbu Modal -->
+    <div id="modal-kkanbu" class="fixed inset-0 bg-black/70 backdrop-blur-sm z-50 hidden items-center justify-center p-4 modal">
+        <div class="bg-gray-900 border border-gray-700 rounded-2xl shadow-2xl w-full max-w-3xl max-h-[90vh] overflow-y-auto relative">
+            <button class="absolute top-4 right-4 text-gray-400 hover:text-white transition-colors close-modal-btn">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+            <div class="p-8 md:p-12">
+                <h3 class="text-3xl font-bold text-white mb-2">깐부 (금융 AI 에이전트)</h3>
+                <div class="my-6 border-t border-gray-700"></div>
+                <div class="space-y-6 text-gray-300 leading-relaxed">
+                    <div>
+                        <h4 class="text-xl font-semibold text-orange-300 mb-2">문제 정의</h4>
+                        <p>투자 초보자들은 금융 정보의 비대칭성과 복잡성으로 인해 합리적인 의사결정에 어려움을 겪습니다. 기존 금융 서비스들은 신뢰할 수 있는 투자 근거를 명확하게 제시하지 못하는 한계가 있었습니다.</p>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-semibold text-orange-300 mb-2">해결 과정</h4>
+                        <ul class="list-disc list-inside space-y-2">
+                            <li><strong class="text-white">XAI(설명가능 AI) 도입:</strong> 사용자가 AI의 답변을 신뢰할 수 있도록, 모든 투자 정보와 답변에 실시간 뉴스 분석 데이터와 FinBERT 기반의 명확한 '근거'를 함께 제시하도록 시스템을 설계했습니다.</li>
+                            <li><strong class="text-white">LLM 에이전트 아키텍처 설계:</strong> 사용자의 질문 의도와 맥락을 정확하게 파악하는 프롬프트 엔지니어링 기술을 적용하고, 실시간 뉴스 감성 분석 데이터 파이프라인을 구축하여 초개인화된 서비스를 완성했습니다.</li>
+                            <li><strong class="text-white">End-to-End 기획:</strong> 아이디어 기획부터 UX/UI 프로토타이핑(Figma), 시스템 개발까지 전 과정에 참여했습니다.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-semibold text-orange-300 mb-2">성과</h4>
+                        <ul class="list-disc list-inside space-y-2">
+                            <li>'설명 가능한' AI 컨셉을 도입하여 사용자 신뢰도를 극대화한 혁신적인 금융 파트너 서비스를 기획했습니다.</li>
+                            <li>복잡한 LLM 에이전트 시스템을 직접 설계하고 기획하며 고도의 AI 기술 이해도와 기획 역량을 증명했습니다.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- DTx Modal -->
+    <div id="modal-dtx" class="fixed inset-0 bg-black/70 backdrop-blur-sm z-50 hidden items-center justify-center p-4 modal">
+        <div class="bg-gray-900 border border-gray-700 rounded-2xl shadow-2xl w-full max-w-3xl max-h-[90vh] overflow-y-auto relative">
+            <button class="absolute top-4 right-4 text-gray-400 hover:text-white transition-colors close-modal-btn">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+            <div class="p-8 md:p-12">
+                <h3 class="text-3xl font-bold text-white mb-2">DTx 플랫폼 사용자 가치 분석</h3>
+                <div class="my-6 border-t border-gray-700"></div>
+                <div class="space-y-6 text-gray-300 leading-relaxed">
+                    <div>
+                        <h4 class="text-xl font-semibold text-orange-300 mb-2">문제 정의</h4>
+                        <p>빠르게 성장하는 디지털 치료제(DTx) 시장에서 사용자가 어떤 기능을 더 선호하고 중요하게 생각하는지에 대한 정량적인 데이터가 부족했습니다. 이는 플랫폼 개발의 우선순위 설정에 어려움을 주었습니다.</p>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-semibold text-orange-300 mb-2">해결 과정</h4>
+                        <ul class="list-disc list-inside space-y-2">
+                            <li><strong class="text-white">AI 기반 리서치 자동화:</strong> Perplexity, GPTs 등 LLM을 활용하여 SCI급 글로벌 문헌 10여 편의 분석을 자동화하고, 연구의 이론적 기반을 빠르게 구축했습니다.</li>
+                            <li><strong class="text-white">정량 분석 설계:</strong> 문헌 분석과 시장 조사를 통해 도출된 핵심 속성을 바탕으로 컨조인트 분석(Choice-Based Conjoint Analysis) 설문을 설계하여, 전국 400명의 사용자로부터 데이터를 수집했습니다.</li>
+                            <li><strong class="text-white">데이터 분석 및 시각화:</strong> 수집된 데이터를 SPSS와 코드를 활용하여 분석하고, 사용자의 기능별 선호도와 지불 의향(WTP)을 정량적으로 도출 및 시각화했습니다.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-semibold text-orange-300 mb-2">성과</h4>
+                        <ul class="list-disc list-inside space-y-2">
+                            <li>디지털 헬스케어 분야에서 사용자 중심 설계를 위한 정량적 선호도 분석 프레임워크를 처음으로 제시했습니다.</li>
+                            <li>연구 결과는 HCI(Human-Computer Interaction) 분야의 권위 있는 학회인 CHI 학회에 제출되었습니다.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
